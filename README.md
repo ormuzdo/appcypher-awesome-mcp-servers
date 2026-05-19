@@ -460,6 +460,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 - <img src="https://cdn.worldvectorlogo.com/logos/thales-1.svg" height="14"/> [CAKM](https://github.com/sanyambassi/thales-cdsp-cakm-mcp-server) - MCP server for Thales CDSP CAKM integration, enabling secure key management, cryptographic operations, and compliance monitoring through AI assistants for Ms SQL and Oracle Databases.
 - <img src="https://cdn.worldvectorlogo.com/logos/thales-1.svg" height="14"/> [CRDP](https://github.com/sanyambassi/thales-cdsp-crdp-mcp-server) - MCP server for Thales CipherTrust Manager RestFul Data Protection service.
 - <img src="https://cdn.worldvectorlogo.com/logos/thales-1.svg" height="14"/> [CSM](https://github.com/sanyambassi/thales-cdsp-csm-mcp-server) - MCP server for Thales CipherTrust Secrets Management
+- <img src="https://github.com/ormuzdo.png" height="14"/> [Agentic Security Shield](https://github.com/ormuzdo/agentic-security-shield) - Drop-in security configs for AI coding agents. 12 layers of protection across 17 AI tools (Claude Code, Cursor, Copilot, Bolt.new, Lovable, v0.dev, Replit Agent, Devin, and 9 more) and 5 backend platforms (Firebase, Supabase, PocketBase, Appwrite, Convex). Defends against prompt injection, MCP tool poisoning, leaked secrets, SSRF, eval injection, PII exposure, autonomous OAuth approval, and subagent privilege escalation. Autonomous A2A purchase via x402 (19 USDC on Base, single-use, replay-protected). SHA-256 file integrity manifest.
 
 <br />
 
